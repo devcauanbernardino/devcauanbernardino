@@ -50,8 +50,6 @@
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=devcauanbernardino&bg_color=0D1117&color=A855F7&line=7C3AED&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
-
 </div>
 
 <br>
