@@ -10,10 +10,10 @@
 
 <div align="center">
 
-🎓 &nbsp;Computer Science · <a href="https://estacio.br" target="_blank">UNESA – Universidade Estácio de Sá</a>  
+🎓 &nbsp;Computer Science · <a href="https://estacio.br" target="_blank">UNESA – Universidade Estácio de Sá</a><br>
 💜 &nbsp;Passionate about building clean, functional web experiences
 
-<br>
+<br><br>
 
 <a href="https://www.linkedin.com/in/cauan-bernardino-diogo/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://github.com/devcauanbernardino" target="_blank"><img src="https://img.shields.io/badge/GitHub-A855F7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
@@ -38,7 +38,7 @@
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=devcauanbernardino&show_icons=true&hide_border=true&title_color=A855F7&icon_color=A855F7&text_color=c9d1d9&bg_color=0D1117" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=devcauanbernardino&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=7C3AED&currStreakLabel=A855F7&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub Streak" />
+<img height="165" src="https://streak-stats.demolab.com/?user=devcauanbernardino&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=7C3AED&currStreakLabel=A855F7&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="GitHub Streak" />
 
 <br>
 
